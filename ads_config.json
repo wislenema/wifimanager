@@ -12,7 +12,7 @@
       "main_ads": "admob",
       "backup_ads": "facebook",
       "admob": {
-        "enabled": true,
+        "enabled": false,
         "app_id": "ca-app-pub-3940256099942544~3347511713",
         "banner": "ca-app-pub-3940256099942544/9214589741",
         "native": "ca-app-pub-3940256099942544/2247696110",
@@ -21,7 +21,7 @@
         "rewarded": "ca-app-pub-3940256099942544/5224354917"
       },
       "facebook": {
-        "enabled": true,
+        "enabled": false,
         "banner": "",
         "native": "",
         "interstitial": "",
