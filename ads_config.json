@@ -12,13 +12,13 @@
       "main_ads": "admob",
       "backup_ads": "facebook",
       "admob": {
-        "enabled": false,
+        "enabled": true,
         "app_id": "ca-app-pub-3940256099942544~3347511713",
-        "banner": "ca-app-pub-3940256099942544/9214589741",
-        "native": "ca-app-pub-3940256099942544/2247696110",
-        "interstitial": "ca-app-pub-3940256099942544/1033173712",
-        "app_open": "ca-app-pub-3940256099942544/9257395921",
-        "rewarded": "ca-app-pub-3940256099942544/5224354917"
+        "banner": "ca-app-pub-1035356215945012/8460633776",
+        "native": "ca-app-pub-1035356215945012/2783579923",
+        "interstitial": "ca-app-pub-1035356215945012/7147552100",
+        "app_open": "ca-app-pub-1035356215945012/3208307099",
+        "rewarded": "ca-app-pub-1035356215945012/1168467110"
       },
       "facebook": {
         "enabled": false,
