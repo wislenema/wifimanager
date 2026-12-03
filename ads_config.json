@@ -28,7 +28,7 @@
         "app_open": "",
         "rewarded": ""
       },
-      "interstitial": { "enabled": true, "frequency": 6 },
+      "interstitial": { "enabled": true, "frequency": 3 },
       "app_open": { "enabled": true },
       "rewarded": { "enabled": true },
       "placements": {
