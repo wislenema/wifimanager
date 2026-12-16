@@ -21,10 +21,10 @@
         "rewarded": "ca-app-pub-1035356215945012/1168467110"
       },
       "facebook": {
-        "enabled": false,
-        "banner": "",
-        "native": "",
-        "interstitial": "",
+        "enabled": true,
+        "banner": "2041360690157652_2041362016824186",
+        "native": "2041360690157652_2041362290157492",
+        "interstitial": "2041360690157652_2041362176824170",
         "app_open": "",
         "rewarded": ""
       },
