@@ -32,9 +32,9 @@
       "app_open": { "enabled": true },
       "rewarded": { "enabled": true },
       "placements": {
-        "home": "banner",
+        "home": "native",
         "devices": "native",
-        "analytics": "banner",
+        "analytics": "native",
         "sms": "native",
         "settings": "native",
         "speed_test": "banner",
